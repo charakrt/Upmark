@@ -57,7 +57,7 @@ The program is interactive, so run it in a terminal. It will not work in DartPad
 ## Example interaction
 
 ```
-Please type the first and last name of a contestant that you would like to change his/her grade on a subject to a different one (ex. John Smith). Emma Carter
+Please type the first and last name of a contestant that you would like to change his/her score on a subject to a different one (ex. John Smith). Emma Carter
 
 Contestant found
 
@@ -66,9 +66,9 @@ Contestant's code is correct
 
 Type the number of the subject (1-6). 2
 
-Type the new grade (0-100, integer number). 95
-The grade has been changed successfully
-Would you like to change the grade to another contestant's subject? (y/n)
+Type the new score (0-100, integer number). 95
+The score has been changed successfully
+Would you like to change the score to another contestant's subject? (y/n)
 ```
 
 ## Author
