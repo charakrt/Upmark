@@ -202,10 +202,10 @@ void main() {
       }
     } while (notOk);
 
-    Problem problem = cTemp!.getProblems()[inputSubject! - 1];
+    Problem problem = cTemp.getProblems()[inputSubject - 1];
 
-    if (inputGrade! > problem.getGrade()) {
-      problem.setGrade(inputGrade!);
+    if (inputGrade > problem.getGrade()) {
+      problem.setGrade(inputGrade);
       print('The score has been changed successfully');
     } else if (inputGrade == problem.getGrade()) {
       print('The new score is same as the one that has already been set');
